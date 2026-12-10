@@ -5,7 +5,7 @@ app = Flask(__name__)
 
 @app.get("/")
 def index():
-    return {"service": "devops-ci-app", "version": "1.1.0-naumenko"}
+    return {"service": "devops-ci-app", "version": "1.0.0"}
 
 
 @app.get("/health")
